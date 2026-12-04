@@ -1,6 +1,6 @@
 # TP3 - Connectes-en quatre 🧠
 
-📦 Projet de départ : Non disponible
+📦 Projet de départ : [Téléchargement](../../static/files/420905_tp3_2.zip)
 
 📽 Vidéo du résultat attendu : [Lien](https://youtu.be/IdzWWtku5aA)
 
@@ -142,19 +142,19 @@ Si la partie se conclue en égalité et qu'il n'est plus possible de cliquer sur
     </tr>
     <tr>
         <td>La gestion des tours est appropriée.<br/>Les flèches sont coloriées adéquatement.<br/>Les jetons peuvent être placés adéquatement.</td>
-        <td>3 pts<br/>4 pts<br/>6 pts</td>
+        <td>3 pts<br/>4 pts<br/>5 pts</td>
     </tr>
     <tr>
         <td>La victoire est bien détectée et annoncée.</td>
         <td>2 pts</td>
     </tr>
     <tr>
-        <td>Rédaction des commentaires :<br/>• Commentaires appropriés.<br/>• Français soigné.</td>
+        <td>Rédaction des commentaires :<br/>• Commentaires appropriés.<br/>• Qualité du français.</td>
         <td><br/>1.5 pts<br/>2.5 pts</td>
     </tr>
     <tr>
-        <td>Qualité du code :<br/>• Usage stratégique des structures enseignées.*<br/>• Pas ou peu de code répétitif.</td>
-        <td><br/>1 pt<br/>3 pts</td>
+        <td>Qualité du code :<br/>• Usage stratégique des structures enseignées.*<br/>• Pas ou peu de code répétitif.<br/>• Variables et constantes bien exploitées.</td>
+        <td><br/>1 pt<br/>3 pts<br/>1 pt</td>
     </tr>
     <tr>
         <td>- Plagiat et / ou incapable d'expliquer son code.<br/>- Usage de notions non abordées en classe. (0 pour le critère associé)<br/>- Points-virgules manquants<br/>- Indentations malpropres</td>
@@ -167,3 +167,9 @@ Si la partie se conclue en égalité et qu'il n'est plus possible de cliquer sur
 </table>
 
 \* Utilisez les if, else if, else, switch, while, for et conditions ternaires de manière stratégique et élégante.
+
+:::note
+
+S'il manque trop de code dans votre projet, il est possible que des points soient perdus pour les catégories **Rédaction des commentaires** et **Qualité du code**, puisque ces points sont basés sur l'ensemble du code. 
+
+:::

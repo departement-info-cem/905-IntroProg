@@ -1,6 +1,6 @@
 # TP3 - Cerf, paon et échelles 🎲
 
-📦 Projet de départ : Non disponible
+📦 Projet de départ : [Téléchargement](../../static/files/420905_tp3_1.zip)
 
 📽 Vidéo du résultat attendu : [Lien](https://youtu.be/0PI0N1tz3Mk)
 
@@ -140,19 +140,19 @@ joueur ait cliqué dessus ou encore quand la partie est terminée ou pas encore 
     </tr>
     <tr>
         <td>Les effets immédiats du lancer de dé sont adéquats.<br/>Les effets retardés du lancer de dé sont adéquats.<br/>Les échelles fonctionnent comme prévues.</td>
-        <td>3 pts<br/>3 pts<br/>5 pts</td>
+        <td>3 pts<br/>2 pts<br/>5 pts</td>
     </tr>
     <tr>
         <td>La victoire est bien détectée et annoncée.</td>
         <td>3 pts</td>
     </tr>
     <tr>
-        <td>Rédaction des commentaires :<br/>• Commentaires appropriés.<br/>• Français soigné.</td>
+        <td>Rédaction des commentaires :<br/>• Commentaires appropriés.<br/>• Qualité du français.</td>
         <td><br/>1.5 pts<br/>2.5 pts</td>
     </tr>
     <tr>
-        <td>Qualité du code :<br/>• Usage stratégique des structures enseignées.*<br/>• Pas ou peu de code répétitif.</td>
-        <td><br/>1 pt<br/>3 pts</td>
+        <td>Qualité du code :<br/>• Usage stratégique des structures enseignées.*<br/>• Pas ou peu de code répétitif.<br/>• Variables et constantes bien exploitées.</td>
+        <td><br/>1 pt<br/>3 pts<br/>1 pt</td>
     </tr>
     <tr>
         <td>- Plagiat et / ou incapable d'expliquer son code.<br/>- Usage de notions non abordées en classe. (0 pour le critère associé)<br/>- Points-virgules manquants<br/>- Indentations malpropres</td>
@@ -165,3 +165,9 @@ joueur ait cliqué dessus ou encore quand la partie est terminée ou pas encore 
 </table>
 
 \* Utilisez les if, else if, else, switch, while, for et conditions ternaires de manière stratégique et élégante.
+
+:::note
+
+S'il manque trop de code dans votre projet, il est possible que des points soient perdus pour les catégories **Rédaction des commentaires** et **Qualité du code**, puisque ces points sont basés sur l'ensemble du code. 
+
+:::
