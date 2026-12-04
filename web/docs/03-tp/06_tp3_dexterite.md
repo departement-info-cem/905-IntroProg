@@ -1,6 +1,6 @@
 # TP3 - Touche l'oeil du boeuf 🤚
 
-📦 Projet de départ : [Téléchargement](../../static/files/420905_tp3_3.zip)
+📦 Projet de départ : [Téléchargement](../../static/files/tp3_3.zip)
 
 📽 Vidéo du résultat attendu : [Lien](https://youtu.be/5qBHyLfzC3Q)
 

@@ -1,6 +1,6 @@
 # TP3 - Connectes-en quatre 🧠
 
-📦 Projet de départ : [Téléchargement](../../static/files/420905_tp3_2.zip)
+📦 Projet de départ : [Téléchargement](../../static/files/tp3_2.zip)
 
 📽 Vidéo du résultat attendu : [Lien](https://youtu.be/IdzWWtku5aA)
 

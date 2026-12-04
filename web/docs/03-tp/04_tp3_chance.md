@@ -1,6 +1,6 @@
 # TP3 - Cerf, paon et échelles 🎲
 
-📦 Projet de départ : [Téléchargement](../../static/files/420905_tp3_1.zip)
+📦 Projet de départ : [Téléchargement](../../static/files/tp3_1.zip)
 
 📽 Vidéo du résultat attendu : [Lien](https://youtu.be/0PI0N1tz3Mk)
 
