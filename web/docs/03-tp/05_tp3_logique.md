@@ -86,16 +86,15 @@ Vous avez le droit d'ajouter autant de **variables globales**, d'**écouteurs d'
         <tr>
             <td>**Placer un jeton**</td>
             <td>
-                Pour placer un jeton dans une colonne, il faudra vérifier toute la colonne à la recherche du **dernier** cercle blanc `"⚪"`. Le dernier cercle blanc `"⚪"` trouvé doit être remplacé par le cercle du joueur. (Donc `"🔴"` ou `"🟡"`)
+                Pour placer un jeton dans une colonne, il faudra vérifier la colonne à partir du bas pour trouver un cercle blanc `"⚪"`. Le premier cercle blanc `"⚪"` trouvé doit être remplacé par le cercle du joueur. (Donc `"🔴"` ou `"🟡"`)
 
                 <center>![Placer un jeton](../../static/img/tp3/jeu2_jeton.png)</center>
 
                 Par exemple, si je choisis la **5e colonne** ... :
 
-                * Est-ce que le texte de l'élément `.trou_5_1` est `"⚪"` ? Oui, on continue ...
-                * Est-ce que le texte de l'élément `.trou_5_2` est `"⚪"` ? Oui, on continue ...
-                * Est-ce que le texte de l'élément `.trou_5_3` est `"⚪"` ? Oui, on continue ...
-                * Est-ce que le texte de l'élément `.trou_5_4` est `"⚪"` ? **Non** ! Je dois placer le jeton dans `.trou_5_3`.
+                * Est-ce que le texte de l'élément `.trou_5_6` est `"⚪"` ? Non, on continue ...
+                * Est-ce que le texte de l'élément `.trou_5_5` est `"⚪"` ? Non, on continue ...
+                * Est-ce que le texte de l'élément `.trou_5_4` est `"⚪"` ? Oui ! Je change le contenu textuel pour `"🔴"` ou `"🟡"`.
             </td>
         </tr>
         <tr>
