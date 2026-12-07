@@ -123,7 +123,7 @@ Assurez-vous de ne pas utiliser les délais des manches précédentes au moment 
     </tr>
     <tr>
         <td>Les objets sont adéquatement déplacés aléatoirement.<br/>Le chronomètre principal est fonctionnel et visible.<br/>Les délais des clics et le calcul de la moyenne sont bien gérés.</td>
-        <td>4 pts<br/>2 pts<br/>5 pts</td>
+        <td>4 pts<br/>2 pts<br/>4 pts</td>
     </tr>
     <tr>
         <td>La fin du jeu est bien gérée et un message est affiché.</td>
