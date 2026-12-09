@@ -537,3 +537,11 @@ let z = parseInt("25");
 let x = parseFloat("25.15px");
 let y = parseFloat("25.15");
 ```
+
+### 🧼 Code propre
+
+1. Choisir le bon type de blocs
+2. Éviter les répétitions
+3. Utiliser des constantes lorsque possible
+4. Simplifier les booléens
+5. Autres détails : points-virgules, espaces, indentations et noms représentatifs.
